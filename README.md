@@ -18,7 +18,7 @@ python ../examples/example_analysis.py --net-dir /path/to/output_dir --labels la
 ## Citation
 
 ```bibtex
-@article{https://doi.org/10.1002/alz71966_001529,
+@article{chen2026morphometric,
   author  = {Chen, Minheng and Chen, Tong and Jian, Xinyan and Liu, Tianming and Blamire, Andrew and O'Brien, John and Su, Li and Zhu, Dajiang},
   title   = {Morphometric Network Alterations in Alzheimer's and Lewy Body Dementia: A Jensen-Shannon Divergence Based Similarity Network Approach},
   journal = {Alzheimer's \& Dementia},
